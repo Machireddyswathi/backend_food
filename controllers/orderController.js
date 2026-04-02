@@ -71,7 +71,7 @@ const userOrders=async(req,res)=>{
     const orders=await orderModel.find({userId:req.body.userId})
     res.json({success:true,data:orders})
   } catch (error) {
-    console.log(Error)
+    console.log(error)
     res.json({success:true,message:"Error"})
   }
 }
